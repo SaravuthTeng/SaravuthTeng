@@ -30,8 +30,9 @@ An automated, modular AWS infrastructure deployment built with **Terraform**, tr
 
 ### 🎓 Certifications & Education
 
-* **Certified Network Defender (CND)**
+* * **AWS Certified Solutions Architect – Associate (SAA-C03)**
 * **Cisco Certified Network Associate (CCNA)**
+* **Certified Network Defender (CND)**
 * **B.S. in Computer Science** — *Royal University of Phnom Penh*
 
 ---
