@@ -1,6 +1,6 @@
 # Hi there, I'm Saravuth Teng 👋
 
-**DevOps & Cloud Infrastructure Engineer | AWS • Terraform • Linux • Network Security**
+**Cloud Infrastructure Engineer & DevOps | AWS • Terraform • Linux • Network Security**
 
 Bridging **10+ years of enterprise IT infrastructure, virtualization, and network security** with modern **Cloud Engineering and DevOps practices**. Focused on transforming traditional data center operations—firewalls, routing, clustering, and monitoring—into automated, version-controlled **Infrastructure as Code (IaC)** on AWS.
 
