@@ -39,5 +39,5 @@ An automated, modular AWS infrastructure deployment built with **Terraform**, tr
 
 ### 📫 Connect With Me
 
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/teng-saravuth-6337a770/)
 * **GitHub:** [@SaravuthTeng](https://github.com)
