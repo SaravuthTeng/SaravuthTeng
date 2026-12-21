@@ -6,7 +6,7 @@ Bridging **10+ years of enterprise IT infrastructure, virtualization, and networ
 
 ---
 
-### 🚀 Featured DevOps Project: [AWS Three-Tier Infrastructure with Terraform](https://github.com)
+### 🚀 Featured DevOps Project: [AWS Three-Tier Infrastructure with Terraform](https://github.com/SaravuthTeng/wp_three_tiers)
 
 An automated, modular AWS infrastructure deployment built with **Terraform**, translating enterprise network segmentation and zero-trust security principles into reusable cloud modules:
 
